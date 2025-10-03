@@ -181,7 +181,6 @@
         (ok ip-id)
     )
 )
-
 ;; Transfer IP ownership
 (define-public (transfer-ip-rights (ip-id uint) (new-owner principal) (price uint))
     (let
