@@ -355,7 +355,6 @@
         (ok true)
     )
 )
-
 ;; Verify cross-chain registration
 (define-public (verify-chain-registration
     (ip-id uint)
