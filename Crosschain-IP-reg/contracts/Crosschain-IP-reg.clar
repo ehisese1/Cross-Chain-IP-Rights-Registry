@@ -81,7 +81,6 @@
         chain-address: (string-ascii 128)
     }
 )
-
 ;; Royalty Tracking
 (define-map royalty-payments
     {ip-id: uint, payment-id: uint}
