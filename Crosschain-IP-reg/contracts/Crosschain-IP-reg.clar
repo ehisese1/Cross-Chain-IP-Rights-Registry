@@ -71,7 +71,6 @@
 )
 
 (define-map dispute-count uint uint)
-
 ;; Cross-Chain Verification
 (define-map chain-verifications
     {chain-id: (string-ascii 64), ip-id: uint}
