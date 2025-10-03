@@ -31,7 +31,6 @@
         royalty-percentage: uint
     }
 )
-
 ;; Ownership History
 (define-map ownership-history
     {ip-id: uint, transfer-id: uint}
