@@ -382,7 +382,6 @@
         (ok true)
     )
 )
-
 ;; Pay royalty
 (define-public (pay-royalty 
     (ip-id uint)
