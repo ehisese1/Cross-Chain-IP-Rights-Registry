@@ -44,7 +44,6 @@
 
 ;; Transfer Tracking
 (define-map transfer-count uint uint)
-
 ;; License Agreements
 (define-map licenses
     {ip-id: uint, licensee: principal}
