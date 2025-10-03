@@ -286,7 +286,6 @@
         (ok true)
     )
 )
-
 ;; File dispute
 (define-public (file-dispute 
     (ip-id uint)
