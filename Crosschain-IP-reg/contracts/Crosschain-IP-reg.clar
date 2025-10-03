@@ -413,7 +413,6 @@
         (ok true)
     )
 )
-
 ;; Renew IP registration
 (define-public (renew-ip-rights (ip-id uint) (additional-days uint))
     (let
