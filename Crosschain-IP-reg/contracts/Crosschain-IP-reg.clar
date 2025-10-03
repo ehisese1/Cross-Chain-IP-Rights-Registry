@@ -321,7 +321,6 @@
         (ok dispute-id)
     )
 )
-
 ;; Resolve dispute (owner only)
 (define-public (resolve-dispute 
     (ip-id uint)
