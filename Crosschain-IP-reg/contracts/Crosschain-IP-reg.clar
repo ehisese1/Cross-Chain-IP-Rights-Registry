@@ -226,7 +226,6 @@
         (ok true)
     )
 )
-
 ;; Grant license
 (define-public (grant-license 
     (ip-id uint)
